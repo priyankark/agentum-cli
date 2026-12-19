@@ -248,7 +248,7 @@ ifconfig | grep "inet "
 ## Links
 
 - [Repository](https://github.com/priyankark/agentum-cli)
-- [AirCodum](https://aircodum.com)
+- [AirCodum](https://aircodum.ai)
 
 ### Rust desktop engine
 
