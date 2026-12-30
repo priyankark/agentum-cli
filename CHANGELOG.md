@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.1 — 2026-12-30
+
+- Update vulnerable runtime and development dependencies. No intended behavior changes.
+
 ## 2.2.0 — 2026-10-27
 
 - Keep capture configuration usable while the display is unavailable, recover captures after it returns, and make failed stream starts retryable without leaked subscriptions.

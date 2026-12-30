@@ -4,7 +4,7 @@ Rust is the default for desktop input, screen capture, screenshots, and image
 processing. The release includes prebuilt native binaries. No Rust toolchain,
 Git checkout, or native compilation is needed for a released installation.
 
-Install with `npm install -g agentum@2.2.0`, then run `ag start`.
+Install with `npm install -g agentum@2.2.1`, then run `ag start`.
 
 ## Compatibility backend
 

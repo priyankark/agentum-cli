@@ -87,12 +87,12 @@ jobs:
         with:
           node-version: ${{ matrix.minimum }}
           architecture: ${{ matrix.arch }}
-      - run: npm run test:package -- release-artifacts/agentum-2.2.0.tgz
+      - run: npm run test:package -- release-artifacts/agentum-2.2.1.tgz
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: '24'
           architecture: ${{ matrix.arch }}
-      - run: npm run test:package -- release-artifacts/agentum-2.2.0.tgz
+      - run: npm run test:package -- release-artifacts/agentum-2.2.1.tgz
       - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: node --test tests/vnc-controls.test.cjs
